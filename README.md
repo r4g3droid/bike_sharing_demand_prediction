@@ -6,7 +6,7 @@ The goal is to compare the performance of **Linear Regression** and **Decision T
 
 ## Dataset
 
-**Source:** [UCI Bike Sharing Dataset](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset)
+**Source:** Kaggle – UCI Bike Sharing Dataset
 
 - Using `hour.csv` (hourly bike rental data).
 - Contains hourly rental records from 2011–2012.

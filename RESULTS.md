@@ -13,8 +13,6 @@ The two models were evaluated using the same features and chronological 80:20 tr
 
 The Decision Tree performed better across all three testing metrics, achieving a higher R² and lower prediction errors. However, its larger training-testing gap suggests a greater risk of overfitting.
 
-![Model Performance Comparison](model_performance_comparison.png)
-
 ## Actual vs. Predicted Values
 
 The plots compare predicted rental counts against actual rental counts. Points closer to the diagonal line represent more accurate predictions.

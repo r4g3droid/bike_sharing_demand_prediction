@@ -41,3 +41,8 @@ The goal is to compare **Linear Regression** and **Decision Tree Regressor** and
 The dataset contains hourly bike rental records from 2011–2012, along with time-related, weather, and environmental features.
 
 The target variable is `cnt`, representing total hourly rentals. The `casual` and `registered` columns are excluded because their sum directly determines the target.
+
+## Project Documentation
+
+- [Detailed Results and Model Comparison](RESULTS.md)
+- [Jupyter Notebook](bike_demand.ipynb)
